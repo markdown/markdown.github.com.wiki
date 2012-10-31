@@ -44,6 +44,13 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [markdown.lua]        | Lua       | (X)HTML       | ?       | A pure Lua implementation. |
 | [Lunamark] | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | Yes | A PEG grammar in Lua. |
 | [lua-discount]        | Lua       | (X)HTML       | Yes     | Lua bindings to Discount. |
+| [Knockoff]            | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
+| [Actuarius]           | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
+| [Lowdown]             | Chicken Scheme| SXML      | No?     | A pure Chicken Sceme implementation. |
+| [markdown.bash]       | Bash      | (X)HTML       | No      | A UNIX bash script using mostly Sed. |
+| [markdown-clj]        | Clojure   | (X)HTML       | ?       | Compiles to both Clojure and ClojureScript.|
+| [md2html.awk]         | Awk       | (X)HTML       | ?       | An Awk implementation.
+
 
 [markdown.pl]: http://daringfireball.com/markdown
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/
@@ -86,3 +93,9 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [markdown.lua]: http://luaforge.net/projects/markdown/
 [lunamark]: http://jgm.github.com/lunamark/
 [lua-discount]: http://asbradbury.org/projects/lua-discount/
+[Knockoff]: http://tristanjuricek.com/knockoff/
+[Actuarius]: https://github.com/chenkelmann/actuarius
+[Lowdown]: http://wiki.call-cc.org/eggref/4/lowdown
+[markdown.bash]: https://github.com/chadbraunduin/markdown.bash
+[markdown-clj]: https://github.com/yogthos/markdown-clj
+[md2html.awk]: https://bitbucket.org/yiyus/md2html.awk 
