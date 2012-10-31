@@ -25,7 +25,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [Discount]            | C        | (X)HTML        | Yes     | A pure C implementation with extras. |
 | [libpandoc]           | C        | many (see Pandoc)| Yes   | A C binding to Pandoc. |
 | [peg-markdown]        | C        | (X)HTML        | Yes      | A C implementation using a PEG Grammar. |
-| [peg-maultimarkdown] [fork]| C   | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
+| [peg-multimarkdown] [fork]| C    | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
 | [Sundown]             | C        | (X)HTML        | Yes     | A pure C implementation with extensions. |
 | [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
