@@ -55,6 +55,10 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [markdown.bash]       | Bash      | (X)HTML       | No      | A UNIX bash script using mostly Sed. |
 | [markdown-clj]        | Clojure   | (X)HTML       | ?       | Compiles to both Clojure and ClojureScript.|
 | [md2html.awk]         | Awk       | (X)HTML       | ?       | An Awk implementation.
+| [Blackfriday]         | Go        | HTML & LaTeX  | No      | A pure Go implementation. |
+| [Goskirt]             | Go        | (X)HTML       | Yes     | Go bindings to Sundown. |
+| [upskirt.go]          | Go        | (X)HTML       | Yes     | Simplified Go bindings to Sundown. |
+
 
 
 [markdown.pl]: http://daringfireball.com/markdown
@@ -109,3 +113,6 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [markdown.bash]: https://github.com/chadbraunduin/markdown.bash
 [markdown-clj]: https://github.com/yogthos/markdown-clj
 [md2html.awk]: https://bitbucket.org/yiyus/md2html.awk 
+[Blackfriday]: https://github.com/russross/blackfriday
+[Goskirt]: https://github.com/madari/goskirt
+[upskirt.go]: https://github.com/buu700/upskirt.go
