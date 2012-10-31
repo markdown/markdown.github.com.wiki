@@ -42,7 +42,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [markdown-js]         | JavaScript| (X)HTML       | No      | A pure JavaScript implementation. |
 | [marked]              | JavaScript| (X)HTML       | Yes     | A pure JavaScript implementation. |
 | [markdown.lua]        | Lua       | (X)HTML       | ?       | A pure Lua implementation. |
-| [Lunamark] | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | A PEG grammar in Lua. |
+| [Lunamark] | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | Yes | A PEG grammar in Lua. |
 | [lua-discount]        | Lua       | (X)HTML       | Yes     | Lua bindings to Discount. |
 
 [markdown.pl]: http://daringfireball.com/markdown
