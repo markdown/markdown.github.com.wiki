@@ -30,6 +30,8 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
+| [Sundown HS]          | Haskell  | (X)HTML        | Yes     | A Haskell binding to Sundown. |
+| [Pandoc]              | Haskell  | many (see site)| Yes     | A superset Haskell implementation. |
 
 
 [markdown.pl]: http://daringfireball.com/markdown
@@ -59,3 +61,5 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [MarkdownSharp]: http://code.google.com/p/markdownsharp
 [MoonShine]: https://github.com/brandonc/moonshine
 [Sundown.net]: https://github.com/txdv/sundown.net
+[Sundown HS]: https://github.com/bitonic/sundown
+[Pandoc]: http://johnmacfarlane.net/pandoc/
