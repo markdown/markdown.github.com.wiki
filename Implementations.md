@@ -11,6 +11,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [PHP Markdown]        | PHP      | (X)HTML        | No      | A PHP implementation.               |
 | [PHP Markdown Extra]  | PHP      | (X)HTML        | Yes     | A superset of Markdown in PHP.      |
 | [markdown-oo-php]     | PHP      | (X)HTML        | Yes     | An object-oriented PHP library.     |
+| [PHP-Sundown]         | PHP      | (X)HTML        | Yes     | PHP Bindings to Sundown. |
 | [Python-Markdown]     | Python 2 & 3 | (X)HTML    | Yes     | A Python implementation with extensions. |
 | [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
 | [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown. |
@@ -49,6 +50,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [PHP Markdown]: http://michelf.ca/projects/php-markdown/
 [PHP Markdown Extra]: http://michelf.ca/projects/php-markdown/extra/
 [markdown-oo-php]: https://github.com/garygolden/markdown-oo-php
+[PHP-Sundown]: https://github.com/chobie/php-sundown
 [Python-Markdown]: http://packages.python.org/Markdown/
 [Python-Markdown2]: https://github.com/trentm/python-markdown2
 [Misaka]: http://misaka.61924.nl/
