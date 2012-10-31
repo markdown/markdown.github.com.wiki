@@ -13,7 +13,15 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [markdown-oo-php]     | PHP      | (X)HTML        | Yes     | An object-oriented PHP library.     |
 | [Python-Markdown]     | Python 2 & 3 | (X)HTML    | Yes     | A Python implementation with extensions. |
 | [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
-| [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown |
+| [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown. |
+| [Python-Discount]     | Python   | (X)HTML        | Yes     | A Python binding to Discount. |
+| [BlueCloth]           | Ruby     | (X)HTML        | ?       | A Ruby binding to Discount. |
+| [BlueFeather]         | Ruby     | ?              | ?       | A pure Ruby implementation. |
+| [ffi-sundown]         | Ruby     | (X)HTML        | ?       | A Ruby FFI binding to Sundown. |
+| [kramdown]            | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
+| [Maruku]              | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
+| [RDiscount]           | Ruby     | (X)HTML        | ?       | A Ruby binding to Discount. |
+| [Redcarpet]           | Ruby     | (X)HTML        | Yes     | A Ruby binding to Sundown. |
 
 [markdown.pl]: http://daringfireball.com/markdown
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/
@@ -25,3 +33,11 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Python-Markdown]: http://packages.python.org/Markdown/
 [Python-Markdown2]: https://github.com/trentm/python-markdown2
 [Misaka]: http://misaka.61924.nl/
+[Python-Discount]: https://github.com/trapeze/python-discount
+[BlueCloth]: http://deveiate.org/projects/BlueCloth
+[BlueFeather]: http://ruby.morphball.net/bluefeather/index_en.html
+[ffi-sundown]: https://github.com/postmodern/ffi-sundown
+[kramdown]: http://kramdown.rubyforge.org/
+[Maruku]: https://github.com/bhollis/maruku
+[RDiscount]: https://github.com/rtomayko/rdiscount
+[Redcarpet]: https://github.com/vmg/redcarpet
