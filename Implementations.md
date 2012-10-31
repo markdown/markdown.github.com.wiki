@@ -25,13 +25,21 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [Discount]            | C        | (X)HTML        | Yes     | A pure C implementation with extras. |
 | [libpandoc]           | C        | many (see Pandoc)| Yes   | A C binding to Pandoc. |
 | [peg-markdown]        | C        | (X)HTML        | Yes      | A C implementation using a PEG Grammar. |
-| [peg-multimarkdown] [fork]| C    | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
+| [peg-multimarkdown] & [fork]| C  | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
 | [Sundown]             | C        | (X)HTML        | Yes     | A pure C implementation with extensions. |
 | [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown HS]          | Haskell  | (X)HTML        | Yes     | A Haskell binding to Sundown. |
 | [Pandoc]              | Haskell  | many (see site)| Yes     | A superset Haskell implementation. |
+| [node-discount]       | Node.js  | (X)HTML        | Yes     | Node.js bindings to Discount. |
+| [RoboSkirt]           | Node.js  | (X)HTML        | Yes     | Node.js bindings to Sundown. |
+| [node-markdown]       | Node.js  | (X)HTML        | No      | Node.js wrapper for Showdown. |
+| [node-multimarkdown]  | Node.js  | (X)HTML        | Yes     | Node.js wrapper for Multimarkdown. |
+| [texts.js]            | Node.js/JavaScript|HTML5, XeLaTeX and Pandoc JSON| ? | A Markdown subset only. |
+| [Showdown]            | JavaScript| (X)HTML       | No      | A pure JavaScript implementation. |
+| [markdown-js]         | JavaScript| (X)HTML       | No      | A pure JavaScript implementation. |
+| [marked]              | JavaScript| (X)HTML       | Yes     | A pure JavaScript implementation. |
 
 
 [markdown.pl]: http://daringfireball.com/markdown
@@ -63,3 +71,11 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Sundown.net]: https://github.com/txdv/sundown.net
 [Sundown HS]: https://github.com/bitonic/sundown
 [Pandoc]: http://johnmacfarlane.net/pandoc/
+[node-discount]: https://github.com/visionmedia/node-discount
+[RoboSkirt]: https://github.com/benmills/robotskirt
+[node-markdown]: https://github.com/andris9/node-markdown
+[node-multimarkdown]: https://github.com/dtjm/node-multimarkdown
+[texts.js]: https://github.com/sheremetyev/texts.js
+[Showdown]: https://github.com/coreyti/showdown
+[markdown-js]: https://github.com/evilstreak/markdown-js
+[marked]: https://github.com/chjj/marked
