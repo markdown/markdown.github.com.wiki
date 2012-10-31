@@ -41,6 +41,11 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [Showdown]            | JavaScript| (X)HTML       | No      | A pure JavaScript implementation. |
 | [markdown-js]         | JavaScript| (X)HTML       | No      | A pure JavaScript implementation. |
 | [marked]              | JavaScript| (X)HTML       | Yes     | A pure JavaScript implementation. |
+| [MarkdownJ]           | Java      | (X)HTML       | No      | A pure Java implementation. |
+| [markdown4j]          | Java      | (X)HTML       | Yes     | A MarkdownJ fork with extensions. |
+| [pegdown]             | Java      | (X)HTML       | Yes     | A pure Java PEG Grammar. |
+| [MarkdownPapers]|Java| AST | ? |A JAVACC grammar definition that produces an abstract syntax tree (AST).|
+| [Txtmark]             | Java      | (X)HTML       | Yes     | A pure Java implementation. |
 | [markdown.lua]        | Lua       | (X)HTML       | ?       | A pure Lua implementation. |
 | [Lunamark] | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | Yes | A PEG grammar in Lua. |
 | [lua-discount]        | Lua       | (X)HTML       | Yes     | Lua bindings to Discount. |
@@ -90,6 +95,11 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Showdown]: https://github.com/coreyti/showdown
 [markdown-js]: https://github.com/evilstreak/markdown-js
 [marked]: https://github.com/chjj/marked
+[MarkdownJ]: http://code.google.com/p/markdownj/
+[markdown4j]: http://code.google.com/p/markdown4j/
+[pegdown]: https://github.com/sirthias/pegdown
+[MarkdownPapers]: http://markdown.tautua.org/
+[Txtmark]: https://github.com/rjeschke/txtmark
 [markdown.lua]: http://luaforge.net/projects/markdown/
 [lunamark]: http://jgm.github.com/lunamark/
 [lua-discount]: http://asbradbury.org/projects/lua-discount/
