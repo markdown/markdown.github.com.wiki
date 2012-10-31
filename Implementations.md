@@ -1,0 +1,27 @@
+There are many different implementations of the markdown parser. The following is intended to assist in choosing the implementation that works best for you.
+
+Note that this is a list of libraries which implement a markdown parser. There may be various editors, websites, command line scripts, and other tools which use any one of these implementations behind the scenes. This list does not include those tools.
+
+| Name                  | Language | Output Formats | Extras? | Description                         |
+| --------------------- | -------- | -------------- | ------- | ----------------------------------- |
+| [markdown.pl]         | Perl     | (X)HTML        | No      | The original implementation.        |
+| [MultiMarkdown]       | Perl     | HTML, PDF, OPML, OpenDocument | Yes | A superset of Markdown.  |
+| [text-markdown]       | Perl     | (X)HTML        | Yes     | The Perl Text::Markdown CPAN module. |
+| [markdown]            | Perl 6   | (X)HTML        | ?       | A Perl 6 implementation of Markdown. |
+| [PHP Markdown]        | PHP      | (X)HTML        | No      | A PHP implementation.               |
+| [PHP Markdown Extra]  | PHP      | (X)HTML        | Yes     | A superset of Markdown in PHP.      |
+| [markdown-oo-php]     | PHP      | (X)HTML        | Yes     | An object-oriented PHP library.     |
+| [Python-Markdown]     | Python 2 & 3 | (X)HTML    | Yes     | A Python implementation with extensions. |
+| [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
+| [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown |
+
+[markdown.pl]: http://daringfireball.com/markdown
+[MultiMarkdown]: http://fletcherpenney.net/multimarkdown/
+[text-markdown]: https://github.com/bobtfish/text-markdown
+[markdown]: https://github.com/masak/markdown
+[PHP Markdown]: http://michelf.ca/projects/php-markdown/
+[PHP Markdown Extra]: http://michelf.ca/projects/php-markdown/extra/
+[markdown-oo-php]: https://github.com/garygolden/markdown-oo-php
+[Python-Markdown]: http://packages.python.org/Markdown/
+[Python-Markdown2]: https://github.com/trentm/python-markdown2
+[Misaka]: http://misaka.61924.nl/
