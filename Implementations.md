@@ -32,7 +32,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown HS]          | Haskell  | (X)HTML        | Yes     | A Haskell binding to Sundown. |
-| [Pandoc]              | Haskell  | many (see site)| Yes     | A superset Haskell implementation. |
+| [Pandoc]|Haskell| (X)HTML, Slidy, Slideous, S5, DZSlides, docx, ODT, OpenDocument, EPUB, DocBook, GNU TexInfo, Groff man pages, LaTeX, ConTeXt, LaTeX Beamer slides, PDF via LaTeX, Markdown, reStructuredText, AsciiDoc, MediaWiki markup, Emacs Org-Mode, Textile| Yes | A superset Haskell implementation. Also accepts input in reStructuredText, textile, HTML, DocBook, or LaTeX. |
 | [node-discount]       | Node.js  | (X)HTML        | Yes     | Node.js bindings to Discount. |
 | [RoboSkirt]           | Node.js  | (X)HTML        | Yes     | Node.js bindings to Sundown. |
 | [node-markdown]       | Node.js  | (X)HTML        | No      | Node.js wrapper for Showdown. |
