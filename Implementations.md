@@ -15,13 +15,22 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
 | [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown. |
 | [Python-Discount]     | Python   | (X)HTML        | Yes     | A Python binding to Discount. |
-| [BlueCloth]           | Ruby     | (X)HTML        | ?       | A Ruby binding to Discount. |
+| [BlueCloth]           | Ruby     | (X)HTML        | Yes       | A Ruby binding to Discount. |
 | [BlueFeather]         | Ruby     | ?              | ?       | A pure Ruby implementation. |
 | [ffi-sundown]         | Ruby     | (X)HTML        | ?       | A Ruby FFI binding to Sundown. |
 | [kramdown]            | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
 | [Maruku]              | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
-| [RDiscount]           | Ruby     | (X)HTML        | ?       | A Ruby binding to Discount. |
+| [RDiscount]           | Ruby     | (X)HTML        | Yes       | A Ruby binding to Discount. |
 | [Redcarpet]           | Ruby     | (X)HTML        | Yes     | A Ruby binding to Sundown. |
+| [Discount]            | C        | (X)HTML        | Yes     | A pure C implementation with extras. |
+| [libpandoc]           | C        | many (see Pandoc)| Yes   | A C binding to Pandoc. |
+| [peg-markdown]        | C        | (X)HTML        | Yes      | A C implementation using a PEG Grammar. |
+| [peg-maultimarkdown] [fork]| C   | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
+| [Sundown]             | C        | (X)HTML        | Yes     | A pure C implementation with extensions. |
+| [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
+| [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
+| [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
+
 
 [markdown.pl]: http://daringfireball.com/markdown
 [MultiMarkdown]: http://fletcherpenney.net/multimarkdown/
@@ -41,3 +50,12 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Maruku]: https://github.com/bhollis/maruku
 [RDiscount]: https://github.com/rtomayko/rdiscount
 [Redcarpet]: https://github.com/vmg/redcarpet
+[Discount]: http://www.pell.portland.or.us/~orc/Code/discount/
+[libpandoc]: https://github.com/toyvo/libpandoc
+[peg-markdown]: https://github.com/jgm/peg-markdown
+[peg-multimarkdown]: https://github.com/dtjm/peg-multimarkdown
+[fork]: https://github.com/danielpunkass/peg-multimarkdown
+[Sundown]: https://github.com/vmg/sundown
+[MarkdownSharp]: http://code.google.com/p/markdownsharp
+[MoonShine]: https://github.com/brandonc/moonshine
+[Sundown.net]: https://github.com/txdv/sundown.net
