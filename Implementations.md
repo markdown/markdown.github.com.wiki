@@ -19,7 +19,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [BlueCloth]           | Ruby     | (X)HTML        | Yes       | A Ruby binding to Discount. |
 | [BlueFeather]         | Ruby     | ?              | ?       | A pure Ruby implementation. |
 | [ffi-sundown]         | Ruby     | (X)HTML        | ?       | A Ruby FFI binding to Sundown. |
-| [kramdown]            | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
+| [kramdown]            | Ruby     | (X)HTML, LaTeX, kramdown's superset of Markdown, PDF via Latex        | Yes     | A pure Ruby superset implementation. Also accepts input in HTML.|
 | [Maruku]              | Ruby     | (X)HTML        | Yes     | A pure Ruby superset implementation. |
 | [RDiscount]           | Ruby     | (X)HTML        | Yes       | A Ruby binding to Discount. |
 | [Redcarpet]           | Ruby     | (X)HTML        | Yes     | A Ruby binding to Sundown. |
