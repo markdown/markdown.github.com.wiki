@@ -51,6 +51,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [lua-discount]        | Lua       | (X)HTML       | Yes     | Lua bindings to Discount. |
 | [Knockoff]            | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
 | [Actuarius]           | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
+| [Laika]               | Scala     | (X)HTML       | No      | A pure Scala implementation. Also supports reStructuredText |
 | [Lowdown]             | Chicken Scheme| SXML      | No?     | A pure Chicken Sceme implementation. |
 | [markdown.bash]       | Bash      | (X)HTML       | No      | A UNIX bash script using mostly Sed. |
 | [markdown-clj]        | Clojure   | (X)HTML       | ?       | Compiles to both Clojure and ClojureScript.|
@@ -109,6 +110,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [lua-discount]: http://asbradbury.org/projects/lua-discount/
 [Knockoff]: http://tristanjuricek.com/knockoff/
 [Actuarius]: https://github.com/chenkelmann/actuarius
+[Laika]: http://planet42.github.io/Laika/
 [Lowdown]: http://wiki.call-cc.org/eggref/4/lowdown
 [markdown.bash]: https://github.com/chadbraunduin/markdown.bash
 [markdown-clj]: https://github.com/yogthos/markdown-clj
