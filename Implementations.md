@@ -31,6 +31,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
+| [MarkdownDeep]        | C# and Javascript |HTML    | Yes     | Open-source implementation of Markdown for C# and Javascript
 | [Sundown HS]          | Haskell  | (X)HTML        | Yes     | A Haskell binding to Sundown. |
 | [Pandoc]|Haskell| (X)HTML, Slidy, Slideous, S5, DZSlides, docx, ODT, OpenDocument, EPUB, DocBook, GNU TexInfo, Groff man pages, LaTeX, ConTeXt, LaTeX Beamer slides, PDF via LaTeX, Markdown, reStructuredText, AsciiDoc, MediaWiki markup, Emacs Org-Mode, Textile| Yes | A superset Haskell implementation. Also accepts input in reStructuredText, textile, HTML, DocBook, or LaTeX. |
 | [node-discount]       | Node.js  | (X)HTML        | Yes     | Node.js bindings to Discount. |
@@ -44,10 +45,10 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [MarkdownJ]           | Java      | (X)HTML       | No      | A pure Java implementation. |
 | [markdown4j]          | Java      | (X)HTML       | Yes     | A MarkdownJ fork with extensions. |
 | [pegdown]             | Java      | (X)HTML       | Yes     | A pure Java PEG Grammar. |
-| [MarkdownPapers]|Java| AST | ? |A JAVACC grammar definition that produces an abstract syntax tree (AST).|
+| [MarkdownPapers]      |Java| AST | ? |A JAVACC grammar definition that produces an abstract syntax tree (AST).|
 | [Txtmark]             | Java      | (X)HTML       | Yes     | A pure Java implementation. |
 | [markdown.lua]        | Lua       | (X)HTML       | ?       | A pure Lua implementation. |
-| [Lunamark] | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | Yes | A PEG grammar in Lua. |
+| [Lunamark]            | Lua | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man | Yes | A PEG grammar in Lua. |
 | [lua-discount]        | Lua       | (X)HTML       | Yes     | Lua bindings to Discount. |
 | [Knockoff]            | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
 | [Actuarius]           | Scala     | (X)HTML       | No?     | A pure Scala implementation. |
@@ -90,6 +91,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [MarkdownSharp]: http://code.google.com/p/markdownsharp
 [MoonShine]: https://github.com/brandonc/moonshine
 [Sundown.net]: https://github.com/txdv/sundown.net
+[MarkdownDeep]: http://www.toptensoftware.com/markdowndeep/
 [Sundown HS]: https://github.com/bitonic/sundown
 [Pandoc]: http://johnmacfarlane.net/pandoc/
 [node-discount]: https://github.com/visionmedia/node-discount
