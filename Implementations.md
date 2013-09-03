@@ -121,4 +121,4 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Blackfriday]: https://github.com/russross/blackfriday
 [Goskirt]: https://github.com/madari/goskirt
 [upskirt.go]: https://github.com/buu700/upskirt.go
-[Luminos] https://menteslibres.net/luminos/
+[Luminos]: https://menteslibres.net/luminos/
