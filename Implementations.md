@@ -61,6 +61,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [Goskirt]             | Go        | (X)HTML       | Yes     | Go bindings to Sundown. |
 | [upskirt.go]          | Go        | (X)HTML       | Yes     | Simplified Go bindings to Sundown. |
 | [Luminos]             | Go        | (X)HTML       | No      | A tiny tool for serving markdown documents.  |
+| [OMD]                 | OCaml     | HTML, Markdown  | Yes      | A pure OCaml implementation.  |
 
 
 
@@ -122,3 +123,4 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Goskirt]: https://github.com/madari/goskirt
 [upskirt.go]: https://github.com/buu700/upskirt.go
 [Luminos]: https://menteslibres.net/luminos/
+[OMD]: https://github.com/pw374/omd
