@@ -15,7 +15,9 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [cebe/markdown]       | PHP      | (X)HTML        | Yes     | A fast and highly extensible PHP implementation. |
 | [Python-Markdown]     | Python 2 & 3 | (X)HTML    | Yes     | A Python implementation with extensions. |
 | [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
-| [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python 2 and 3 binding for Sundown. |
+| [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python binding for Sundown. |
+| [python-hoedown]      | Python   | (X)HTML        | Yes     | A Python binding to Hoedown. |
+| [Hoep]                | Python   | (X)HTML        | Yes     | A Python binding to Hoedown. |
 | [Python-Discount]     | Python   | (X)HTML        | Yes     | A Python binding to Discount. |
 | [BlueCloth]           | Ruby     | (X)HTML        | Yes       | A Ruby binding to Discount. |
 | [BlueFeather]         | Ruby     | ?              | ?       | A pure Ruby implementation. |
@@ -29,6 +31,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [peg-markdown]        | C        | (X)HTML        | Yes      | A C implementation using a PEG Grammar. |
 | [peg-multimarkdown] & [fork]| C  | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
 | [Sundown]             | C        | (X)HTML        | Yes     | A pure C implementation with extensions. |
+| [Hoedown]             | C        | (X)HTML        | Yes     | A fork of Sundown. |
 | [MMMarkdown]          | Objective-C | (X)HTML     | Planned? | A pure Objective-C static library. |
 | [CocoaMarkdown]       | Objective-C | (X)HTML     | No      | A direct port of markdown.pl to Objective-C. |
 | [GHMarkdownParser]    | Objective-C | (X)HTML     | Yes     | An Objective-C binding to Discount. |
@@ -130,3 +133,6 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [MMMarkdown]: https://github.com/mdiep/MMMarkdown
 [CocoaMarkdown]: https://github.com/bensyverson/CocoaMarkdown
 [GHMarkdownParser]: https://github.com/OliverLetterer/GHMarkdownParser
+[Hoedown]: https://github.com/hoedown/hoedown
+[python-hoedown]: https://github.com/hhatto/python-hoedown
+[Hoep]: https://github.com/Anomareh/Hoep
