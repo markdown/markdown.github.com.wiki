@@ -29,6 +29,9 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [peg-markdown]        | C        | (X)HTML        | Yes      | A C implementation using a PEG Grammar. |
 | [peg-multimarkdown] & [fork]| C  | (X)HTML        | Yes     | A C implementation of MultiMarkdown. |
 | [Sundown]             | C        | (X)HTML        | Yes     | A pure C implementation with extensions. |
+| [MMMarkdown]          | Objective-C | (X)HTML     | Planned? | A pure Objective-C static library. |
+| [CocoaMarkdown]       | Objective-C | (X)HTML     | No      | A direct port of markdown.pl to Objective-C. |
+| [GHMarkdownParser]    | Objective-C | (X)HTML     | Yes     | An Objective-C binding to Discount. |
 | [MarkdownSharp]       | C#       | (X)HTML        | ?       | A C# implementation used by Stack Overflow.|
 | [MoonShine]           | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
 | [Sundown.net]         | C# (.NET)| (X)HTML        | Yes     | A .NET binding to Sundown. |
@@ -124,3 +127,6 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Goskirt]: https://github.com/madari/goskirt
 [upskirt.go]: https://github.com/buu700/upskirt.go
 [OMD]: https://github.com/pw374/omd
+[MMMarkdown]: https://github.com/mdiep/MMMarkdown
+[CocoaMarkdown]: https://github.com/bensyverson/CocoaMarkdown
+[GHMarkdownParser]: https://github.com/OliverLetterer/GHMarkdownParser
