@@ -14,6 +14,7 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [PHP-Sundown]         | PHP      | (X)HTML        | Yes     | PHP Bindings to Sundown. |
 | [cebe/markdown]       | PHP      | (X)HTML        | Yes     | A fast and highly extensible PHP implementation. |
 | [Python-Markdown]     | Python 2 & 3 | (X)HTML    | Yes     | A Python implementation with extensions. |
+| [Mistune]             | Python 2, 3, & pypy | (X)HTML | Yes | A Python port of Marked. |
 | [Python-Markdown2]    | Python   | (X)HTML        | Yes     | A direct port of markdown.pl to Python. |
 | [Misaka]              | Python 2 & 3 | (X)HTML    | Yes     | A Python binding for Sundown. |
 | [python-hoedown]      | Python   | (X)HTML        | Yes     | A Python binding to Hoedown. |
@@ -136,3 +137,4 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [Hoedown]: https://github.com/hoedown/hoedown
 [python-hoedown]: https://github.com/hhatto/python-hoedown
 [Hoep]: https://github.com/Anomareh/Hoep
+[Mistune]: http://mistune.readthedocs.org/en/latest/
