@@ -10,6 +10,8 @@ Note that this is a list of libraries which implement a markdown parser. There m
 | [markdown]            | Perl 6   | (X)HTML        | ?       | A Perl 6 implementation of Markdown. |
 | [PHP Markdown]        | PHP      | (X)HTML        | No      | A PHP implementation.               |
 | [PHP Markdown Extra]  | PHP      | (X)HTML        | Yes     | A superset of Markdown in PHP.      |
+| [Parsedown]           | PHP      | (X)HTML        | Yes     | A fast and extensible Markdown parser |
+| [Parsedown Extra]     | PHP      | (X)HTML        | Yes     | A fast and extensible Markdown Extra parser |
 | [markdown-oo-php]     | PHP      | (X)HTML        | Yes     | An object-oriented PHP library.     |
 | [PHP-Sundown]         | PHP      | (X)HTML        | Yes     | PHP Bindings to Sundown. |
 | [cebe/markdown]       | PHP      | (X)HTML        | Yes     | A fast and highly extensible PHP implementation. |
@@ -138,3 +140,5 @@ Note that this is a list of libraries which implement a markdown parser. There m
 [python-hoedown]: https://github.com/hhatto/python-hoedown
 [Hoep]: https://github.com/Anomareh/Hoep
 [Mistune]: http://mistune.readthedocs.org/en/latest/
+[Parsedown]: http://parsedown.org/
+[Parsedown Extra]: https://github.com/erusev/parsedown-extra
