@@ -74,6 +74,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [Goskirt]             | Go        | (X)HTML       | Yes     | Go bindings to Sundown. |
 | [upskirt.go]          | Go        | (X)HTML       | Yes     | Simplified Go bindings to Sundown. |
 | [OMD]                 | OCaml     | HTML, Markdown  | Yes      | A pure OCaml implementation.  |
+| [remark]              | JavaScript| (X)HTML       | Yes     | A pure JavaScript implementation. |
 
 
 
@@ -145,3 +146,4 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [Mistune]: http://mistune.readthedocs.org/en/latest/
 [Parsedown]: http://parsedown.org/
 [Parsedown Extra]: https://github.com/erusev/parsedown-extra
+[remark]: https://github.com/remarkjs/remark
