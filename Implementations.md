@@ -71,6 +71,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [markdown-clj]        | Clojure   | (X)HTML       | ?       | Compiles to both Clojure and ClojureScript.|
 | [md2html.awk]         | Awk       | (X)HTML       | ?       | An Awk implementation.
 | [Blackfriday]         | Go        | HTML & LaTeX  | No      | A pure Go implementation. |
+| [Goldmark]            | Go        | HTML          | Yes     | Go implementation compliance with CommonMark. |
 | [Goskirt]             | Go        | (X)HTML       | Yes     | Go bindings to Sundown. |
 | [upskirt.go]          | Go        | (X)HTML       | Yes     | Simplified Go bindings to Sundown. |
 | [OMD]                 | OCaml     | HTML, Markdown  | Yes      | A pure OCaml implementation.  |
@@ -134,6 +135,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [markdown-clj]: https://github.com/yogthos/markdown-clj
 [md2html.awk]: https://bitbucket.org/yiyus/md2html.awk 
 [Blackfriday]: https://github.com/russross/blackfriday
+[Goldmark]: https://github.com/yuin/goldmark
 [Goskirt]: https://github.com/madari/goskirt
 [upskirt.go]: https://github.com/buu700/upskirt.go
 [OMD]: https://github.com/pw374/omd
