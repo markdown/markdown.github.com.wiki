@@ -74,6 +74,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [Goldmark]            | Go        | HTML          | Yes     | Go implementation compliance with CommonMark. |
 | [Goskirt]             | Go        | (X)HTML       | Yes     | Go bindings to Sundown. |
 | [upskirt.go]          | Go        | (X)HTML       | Yes     | Simplified Go bindings to Sundown. |
+| [Lute]                | Go        | HTML          | Yes     | Go implementation compliance with CommonMark/GFM. |
 | [OMD]                 | OCaml     | HTML, Markdown  | Yes      | A pure OCaml implementation.  |
 | [remark]              | JavaScript| (X)HTML       | Yes     | A pure JavaScript implementation. |
 
