@@ -139,6 +139,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [Goldmark]: https://github.com/yuin/goldmark
 [Goskirt]: https://github.com/madari/goskirt
 [upskirt.go]: https://github.com/buu700/upskirt.go
+[Lute]: https://github.com/88250/lute
 [OMD]: https://github.com/pw374/omd
 [MMMarkdown]: https://github.com/mdiep/MMMarkdown
 [CocoaMarkdown]: https://github.com/bensyverson/CocoaMarkdown
