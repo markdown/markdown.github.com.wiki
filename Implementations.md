@@ -36,6 +36,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [marked]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [remark]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [Showdown]                   | JavaScript          | (X)HTML                                                        | No       | A pure JavaScript implementation.
+| [CommonMark.jl]              | Julia               | HTML and LaTeX                                                 | Yes      | Pure Julia implementation with CommonMark compliance and extensions.
 | [lua-discount]               | Lua                 | (X)HTML                                                        | Yes      | Lua bindings to Discount.
 | [Lunamark]                   | Lua                 | HTML, dzslides, Docbook, ConTeXt, LaTeX, and Groff man         | Yes      | A PEG grammar in Lua.
 | [markdown.lua]               | Lua                 | (X)HTML                                                        | ?        | A pure Lua implementation.
@@ -83,6 +84,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [BlueFeather]: http://ruby.morphball.net/bluefeather/index_en.html
 [cebe/markdown]: https://github.com/cebe/markdown/#readme
 [CocoaMarkdown]: https://github.com/bensyverson/CocoaMarkdown
+[CommonMark.jl]: https://github.com/MichaelHatherly/CommonMark.jl
 [Discount]: http://www.pell.portland.or.us/~orc/Code/discount/
 [ffi-sundown]: https://github.com/postmodern/ffi-sundown
 [fork]: https://github.com/danielpunkass/peg-multimarkdown
