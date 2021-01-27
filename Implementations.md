@@ -94,7 +94,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [Hoedown]: https://github.com/hoedown/hoedown
 [Hoep]: https://github.com/Anomareh/Hoep
 [Knockoff]: http://tristanjuricek.com/knockoff/
-[kramdown]: http://kramdown.rubyforge.org/
+[kramdown]: https://kramdown.gettalong.org/
 [Laika]: http://planet42.github.io/Laika/
 [libpandoc]: https://github.com/toyvo/libpandoc
 [Lowdown]: http://wiki.call-cc.org/eggref/4/lowdown
