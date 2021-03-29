@@ -77,6 +77,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [Actuarius]                  | Scala               | (X)HTML                                                        | No?      | A pure Scala implementation.
 | [Knockoff]                   | Scala               | (X)HTML                                                        | No?      | A pure Scala implementation.
 | [Laika]                      | Scala               | (X)HTML                                                        | No       | A pure Scala implementation. Also supports reStructuredText
+| [Pulldown-cmark]             | Rust                | (X)HTML                                                        | Yes      | A pull parser for CommonMark, written in Rust - coming with a simple command-line tool as well as a library.
 
 [Actuarius]: https://github.com/chenkelmann/actuarius
 [Blackfriday]: https://github.com/russross/blackfriday
@@ -150,3 +151,4 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [texts.js]: https://github.com/sheremetyev/texts.js
 [Txtmark]: https://github.com/rjeschke/txtmark
 [upskirt.go]: https://github.com/buu700/upskirt.go
+[Pulldown-cmark]: https://github.com/raphlinus/pulldown-cmark
