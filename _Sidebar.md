@@ -1,1 +1,0 @@
-[nft_01@opensea.com](nft_1999@opensea.com)# ![chew](genesis.wordrecord.com)
