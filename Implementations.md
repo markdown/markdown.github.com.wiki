@@ -34,6 +34,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [Txtmark]                    | Java                | (X)HTML                                                        | Yes      | A pure Java implementation.
 | [markdown-js]                | JavaScript          | (X)HTML                                                        | No       | A pure JavaScript implementation.
 | [marked]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
+| [MarkitJS]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [remark]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [Showdown]                   | JavaScript          | (X)HTML                                                        | No       | A pure JavaScript implementation.
 | [CommonMark.jl]              | Julia               | HTML and LaTeX                                                 | Yes      | Pure Julia implementation with CommonMark compliance and extensions.
@@ -116,6 +117,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [MarkdownPapers]: http://markdown.tautua.org/
 [MarkdownSharp]: http://code.google.com/p/markdownsharp
 [marked]: https://github.com/chjj/marked
+[MarkitJS]: https://github.com/ozboware/markitJS
 [Maruku]: https://github.com/bhollis/maruku
 [md2html.awk]: https://bitbucket.org/yiyus/md2html.awk
 [Misaka]: http://misaka.61924.nl/
