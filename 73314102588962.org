@@ -1,1 +1,0 @@
-npm run verify -- --tree=merkle-tree.json --hash=08a72001307d26afe079f6582ea5aacbeb7e1a0108a72001307d26afe079f6582ea5aacbeb7e1a01* ** *** 
