@@ -61,6 +61,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [PHP Markdown Extra]         | PHP                 | (X)HTML                                                        | Yes      | A superset of Markdown in PHP.
 | [PHP Markdown]               | PHP                 | (X)HTML                                                        | No       | A PHP implementation.
 | [PHP-Sundown]                | PHP                 | (X)HTML                                                        | Yes      | PHP Bindings to Sundown.
+| [taufik-nurrohman/markdown]  | PHP                 | AST, (X)HTML                                                   | Yes      | A Markdown parser that support Markdown Extra syntax, plus image and table caption syntax.
 | [Hoep]                       | Python              | (X)HTML                                                        | Yes      | A Python binding to Hoedown.
 | [Python-Discount]            | Python              | (X)HTML                                                        | Yes      | A Python binding to Discount.
 | [python-hoedown]             | Python              | (X)HTML                                                        | Yes      | A Python binding to Hoedown.
@@ -151,6 +152,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [Sundown HS]: https://github.com/bitonic/sundown
 [Sundown.net]: https://github.com/txdv/sundown.net
 [Sundown]: https://github.com/vmg/sundown
+[taufik-nurrohman/markdown]: https://github.com/taufik-nurrohman/markdown
 [tcllib markdown]: https://core.tcl-lang.org/tcllib/doc/trunk/embedded/md/tcllib/files/modules/markdown/markdown.md
 [text-markdown]: https://github.com/bobtfish/text-markdown
 [texts.js]: https://github.com/sheremetyev/texts.js
