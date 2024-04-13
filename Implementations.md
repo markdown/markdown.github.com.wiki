@@ -33,7 +33,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [pegdown]                    | Java                | (X)HTML                                                        | Yes      | A pure Java PEG Grammar.
 | [Txtmark]                    | Java                | (X)HTML                                                        | Yes      | A pure Java implementation.
 | [markdown-js]                | JavaScript          | (X)HTML                                                        | No       | A pure JavaScript implementation.
-| [markdown-to-jsx]                | JavaScript          | (X)HTML                                                        | Yes       | A pure JavaScript implementation that outputs as React JSX.
+| [markdown-to-jsx]                | JavaScript          | JSX                                                        | Yes       | A pure JavaScript implementation that outputs as React JSX.
 | [marked]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [MarkitJS]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [remark]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
