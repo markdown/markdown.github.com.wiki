@@ -33,6 +33,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 | [pegdown]                    | Java                | (X)HTML                                                        | Yes      | A pure Java PEG Grammar.
 | [Txtmark]                    | Java                | (X)HTML                                                        | Yes      | A pure Java implementation.
 | [markdown-js]                | JavaScript          | (X)HTML                                                        | No       | A pure JavaScript implementation.
+| [markdown-to-jsx]                | JavaScript          | (X)HTML                                                        | Yes       | A pure JavaScript implementation that outputs as React JSX.
 | [marked]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [MarkitJS]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
 | [remark]                     | JavaScript          | (X)HTML                                                        | Yes      | A pure JavaScript implementation.
@@ -107,6 +108,7 @@ List of [CommonMark](http://commonmark.org/) implementations can be found at [co
 [Lute]: https://github.com/88250/lute
 [markdown-clj]: https://github.com/yogthos/markdown-clj
 [markdown-js]: https://github.com/evilstreak/markdown-js
+[markdown-to-jsx]: https://github.com/quantizor/markdown-to-jsx
 [markdown-oo-php]: https://github.com/garygolden/markdown-oo-php
 [markdown.bash]: https://github.com/chadbraunduin/markdown.bash
 [markdown.lua]: http://luaforge.net/projects/markdown/
